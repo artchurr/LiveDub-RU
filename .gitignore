@@ -1,0 +1,61 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config.local.*
+secrets/
+
+# Downloaded AI models and large data
+models/
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Local audio and video
+recordings/
+output/
+*.wav
+*.mp3
+*.mp4
+
+# Local application data
+cache/
+data/local/
