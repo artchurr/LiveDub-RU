@@ -108,6 +108,12 @@ The current automated test suite covers basic configuration defaults and documen
 
 Bug reports, reproducible performance measurements, documentation improvements, and focused pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
+
 ## License
 
-A project license has not yet been selected. Until a license is added, do not assume that the source code may be redistributed, modified, or used commercially. Third-party packages and voice/model files remain subject to their own licenses and terms.
+LiveDub RU is distributed under the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
+Third-party dependencies, speech models, and AI models remain subject to their respective licenses and terms of use.
+
